@@ -9,9 +9,3 @@ print(numbers)
 
 numbers.remove(20)
 print(numbers)
-
-# OUTPUT:
-# ['fig', 'kiwi', 'mango', 'banana']
-# ['banana', 'mango', 'kiwi', 'fig']
-# [10, 20, 30, 40]
-# [10, 30, 40]

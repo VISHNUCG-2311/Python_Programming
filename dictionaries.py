@@ -6,7 +6,3 @@ del student["age"]
 
 print(student, len(student))
 print("name" in student, "Kumar" in student)
-
-# OUTPUT:
-# {'name': 'Kumar', 'city': 'Chennai'} 2
-# True False

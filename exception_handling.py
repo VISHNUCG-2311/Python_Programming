@@ -7,7 +7,3 @@ except ValueError:
 
 finally:
     print("Program completed")
-
-# OUTPUT:
-# Invalid input
-# Program completed

@@ -7,7 +7,3 @@ class Student:
 student1 = Student()
 
 student1.display()
-
-# OUTPUT:
-# Name: Arun
-# Department: Information Technology

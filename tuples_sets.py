@@ -11,10 +11,3 @@ print(sorted(numbers))
 numbers.add(40)
 
 print(sorted(numbers))
-
-# OUTPUT:
-# ('Python', 'Java', 'SQL')
-# Python
-# 3
-# [10, 20, 30]
-# [10, 20, 30, 40]

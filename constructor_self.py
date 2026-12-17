@@ -11,7 +11,3 @@ class Student:
 student1 = Student("Arun", 22)
 
 student1.display()
-
-# OUTPUT:
-# Name: Arun
-# Age: 22

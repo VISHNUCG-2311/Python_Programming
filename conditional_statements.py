@@ -8,6 +8,3 @@ elif mark >= 50:
     print("Grade C")
 else:
     print("Fail")
-
-# OUTPUT:
-# Grade B
